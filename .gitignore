@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (au cas où)
+node_modules/
+package-lock.json
+
+# Python (au cas où)
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# OS
+Thumbs.db
+ehthumbs.db
